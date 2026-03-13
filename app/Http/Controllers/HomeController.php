@@ -20,4 +20,8 @@ class HomeController extends Controller
     {
         return view('contact');
     }
+     public function welcome()
+    {
+        return view('welcome');
+    }
 }
